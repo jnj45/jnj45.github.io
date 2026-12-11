@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0">
+    <channel>
+      <title>풀스택 개발 지식 베이스</title>
+      <link>https://jnj45.github.io</link>
+      <description>최근 10 건 on 풀스택 개발 지식 베이스</description>
+      <generator>Quartz -- quartz.jzhao.xyz</generator>
+      <item>
+    <title>springdoc-openapi와 Swagger UI로 Spring Boot API 문서화하기</title>
+    <link>https://jnj45.github.io/20_knowledge/22_backend/springdoc-openapi%EC%99%80-swagger-ui%EB%A1%9C-spring-boot-api-%EB%AC%B8%EC%84%9C%ED%99%94%ED%95%98%EA%B8%B0</link>
+    <guid>https://jnj45.github.io/20_knowledge/22_backend/springdoc-openapi%EC%99%80-swagger-ui%EB%A1%9C-spring-boot-api-%EB%AC%B8%EC%84%9C%ED%99%94%ED%95%98%EA%B8%B0</guid>
+    <description><![CDATA[ 핵심 개념 요약 OpenAPI는 REST API의 경로·요청·응답·인증을 JSON/YAML로 적는 표준 형식이다. Swagger UI는 그 명세를 읽어 문서 화면과 호출 도구를 보여 주는 웹 도구다. ]]></description>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+  </item><item>
+    <title>Windows에서 Docker로 PostgreSQL 설치하고 DBeaver로 연결하기</title>
+    <link>https://jnj45.github.io/20_knowledge/24_devops_infra/windows%EC%97%90%EC%84%9C-docker%EB%A1%9C-postgresql-%EC%84%A4%EC%B9%98%ED%95%98%EA%B3%A0-dbeaver%EB%A1%9C-%EC%97%B0%EA%B2%B0%ED%95%98%EA%B8%B0</link>
+    <guid>https://jnj45.github.io/20_knowledge/24_devops_infra/windows%EC%97%90%EC%84%9C-docker%EB%A1%9C-postgresql-%EC%84%A4%EC%B9%98%ED%95%98%EA%B3%A0-dbeaver%EB%A1%9C-%EC%97%B0%EA%B2%B0%ED%95%98%EA%B8%B0</guid>
+    <description><![CDATA[ 핵심 개념 요약 Windows에 WSL → Docker Desktop을 설치하고, postgres 공식 이미지로 로컬 개발용 PostgreSQL 컨테이너를 띄운다. ]]></description>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+  </item><item>
+    <title>풀스택 개발 지식 베이스</title>
+    <link>https://jnj45.github.io/</link>
+    <guid>https://jnj45.github.io/</guid>
+    <description><![CDATA[ 프론트엔드, 백엔드, 데이터베이스, DevOps, AI 도구를 다루며 배운 내용과 트러블슈팅 기록을 정리하는 공간입니다. 왼쪽 탐색기에서 폴더별로 보거나, 검색(Ctrl+K)과 태그로 노트를 찾을 수 있습니다. ]]></description>
+    <pubDate>Tue, 08 Dec 2026 08:13:38 GMT</pubDate>
+  </item><item>
+    <title>구글 OTP(TOTP) 2차 인증 연동</title>
+    <link>https://jnj45.github.io/20_knowledge/22_backend/%EA%B5%AC%EA%B8%80-otp(totp)-2%EC%B0%A8-%EC%9D%B8%EC%A6%9D-%EC%97%B0%EB%8F%99</link>
+    <guid>https://jnj45.github.io/20_knowledge/22_backend/%EA%B5%AC%EA%B8%80-otp(totp)-2%EC%B0%A8-%EC%9D%B8%EC%A6%9D-%EC%97%B0%EB%8F%99</guid>
+    <description><![CDATA[ 핵심 개념 요약 구글 OTP는 TOTP(RFC 6238) 표준을 쓴다. 서버와 휴대폰 앱이 같은 비밀키를 나눠 갖고, 현재 시각(30초 단위) 으로 각자 같은 계산을 해서 6자리를 만든다. 두 값이 같으면 “그 휴대폰을 가진 사람”으로 인정한다. ]]></description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+  </item><item>
+    <title>Obsidian 노트를 GitHub Pages로 선택 게시 (Quartz)</title>
+    <link>https://jnj45.github.io/20_knowledge/24_devops_infra/obsidian-%EB%85%B8%ED%8A%B8%EB%A5%BC-github-pages%EB%A1%9C-%EC%84%A0%ED%83%9D-%EA%B2%8C%EC%8B%9C-(quartz)</link>
+    <guid>https://jnj45.github.io/20_knowledge/24_devops_infra/obsidian-%EB%85%B8%ED%8A%B8%EB%A5%BC-github-pages%EB%A1%9C-%EC%84%A0%ED%83%9D-%EA%B2%8C%EC%8B%9C-(quartz)</guid>
+    <description><![CDATA[ 핵심 개념 요약 Obsidian vault는 비공개 저장소에 두고, frontmatter에 publish: true가 있는 노트만 골라 정적 사이트(Quartz) 로 빌드해서 공개 저장소의 GitHub Pages에 배포한다. ]]></description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+  </item><item>
+    <title>Quartz로 GitHub Pages 배포 시 Site not found(404)와 CNAME 파일 문제</title>
+    <link>https://jnj45.github.io/30_troubleshooting/2026-12-08-quartz-github-pages-%EB%B0%B0%ED%8F%AC-%EC%98%A4%EB%A5%98-%EC%88%98%EC%A0%95</link>
+    <guid>https://jnj45.github.io/30_troubleshooting/2026-12-08-quartz-github-pages-%EB%B0%B0%ED%8F%AC-%EC%98%A4%EB%A5%98-%EC%88%98%EC%A0%95</guid>
+    <description><![CDATA[ 핵심 요약 (TL;DR) 증상: 배포 직후 jnj45.github.io 가 Site not found · GitHub Pages(404)를 냈다. 빌드 결과에는 의도하지 않은 CNAME 파일(jnj45.github.io)이 들어 있었다. ]]></description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+  </item><item>
+    <title>구글 OTP 최초 등록 시 인증번호 6자리가 계속 불일치</title>
+    <link>https://jnj45.github.io/30_troubleshooting/2026-12-08-%EA%B5%AC%EA%B8%80otp-%EC%9D%B8%EC%A6%9D%EB%B2%88%ED%98%B8-%EB%B6%88%EC%9D%BC%EC%B9%98</link>
+    <guid>https://jnj45.github.io/30_troubleshooting/2026-12-08-%EA%B5%AC%EA%B8%80otp-%EC%9D%B8%EC%A6%9D%EB%B2%88%ED%98%B8-%EB%B6%88%EC%9D%BC%EC%B9%98</guid>
+    <description><![CDATA[ 핵심 요약 (TL;DR) 증상: admin 계정으로 처음 로그인해 QR을 등록하고 6자리를 입력하면 계속 “인증번호가 올바르지 않습니다”가 뜬다. 원인: 로그인할 때마다 새 비밀키(QR)를 발급해서, 휴대폰 앱의 예전 항목과 서버의 비밀키가 달랐다. ]]></description>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+  </item><item>
+    <title>20_Knowledge</title>
+    <link>https://jnj45.github.io/20_knowledge/</link>
+    <guid>https://jnj45.github.io/20_knowledge/</guid>
+    <description><![CDATA[  ]]></description>
+    <pubDate>Fri, 11 Dec 2026 04:44:03 GMT</pubDate>
+  </item><item>
+    <title>22_Backend</title>
+    <link>https://jnj45.github.io/20_knowledge/22_backend/</link>
+    <guid>https://jnj45.github.io/20_knowledge/22_backend/</guid>
+    <description><![CDATA[  ]]></description>
+    <pubDate>Fri, 11 Dec 2026 04:44:03 GMT</pubDate>
+  </item><item>
+    <title>24_DevOps_Infra</title>
+    <link>https://jnj45.github.io/20_knowledge/24_devops_infra/</link>
+    <guid>https://jnj45.github.io/20_knowledge/24_devops_infra/</guid>
+    <description><![CDATA[  ]]></description>
+    <pubDate>Fri, 11 Dec 2026 04:44:03 GMT</pubDate>
+  </item>
+    </channel>
+  </rss>
